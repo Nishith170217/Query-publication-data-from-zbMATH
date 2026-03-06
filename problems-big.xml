@@ -1,0 +1,106 @@
+<Problems>
+  <Problem id="0" type="coauthors">
+    <Author>https://zbmath.org/authors/?q=ai%3Avaisova.m-d</Author>
+  </Problem>
+  <Problem id="1" type="coauthors">
+    <Author>https://zbmath.org/authors/?q=ai%3Aharmer.russ</Author>
+  </Problem>
+  <Problem id="2" type="coauthors">
+    <Author>https://zbmath.org/authors/?q=ai%3Ajia.dajiang</Author>
+  </Problem>
+  <Problem id="3" type="coauthors">
+    <Author>https://zbmath.org/authors/?q=ai%3Aauray.stephane</Author>
+  </Problem>
+  <Problem id="4" type="coauthors">
+    <Author>https://zbmath.org/authors/?q=ai%3Akoponen.vera</Author>
+  </Problem>
+  <Problem id="5" type="coauthors">
+    <Author>https://zbmath.org/authors/?q=ai%3Achang.huilan</Author>
+  </Problem>
+  <Problem id="6" type="coauthors">
+    <Author>https://zbmath.org/authors/?q=ai%3Amulenko.i-o</Author>
+  </Problem>
+  <Problem id="7" type="coauthors">
+    <Author>https://zbmath.org/authors/?q=ai%3Ahe.wenqing</Author>
+  </Problem>
+  <Problem id="8" type="coauthors">
+    <Author>https://zbmath.org/authors/?q=ai%3Afilip.alexandru-darius</Author>
+  </Problem>
+  <Problem id="9" type="coauthors">
+    <Author>https://zbmath.org/authors/?q=ai%3Amackay.robert-s</Author>
+  </Problem>
+  <Problem id="10" type="msc-intersection">
+    <Classification>https://zbmath.org/classification/?q=cc%3A00A06</Classification>
+    <Classification>https://zbmath.org/classification/?q=cc%3A97-01</Classification>
+  </Problem>
+  <Problem id="11" type="msc-intersection">
+    <Classification>https://zbmath.org/classification/?q=cc%3A26</Classification>
+    <Classification>https://zbmath.org/classification/?q=cc%3A01A20</Classification>
+    <Classification>https://zbmath.org/classification/?q=cc%3A00</Classification>
+  </Problem>
+  <Problem id="12" type="msc-intersection">
+    <Classification>https://zbmath.org/classification/?q=cc%3A16</Classification>
+    <Classification>https://zbmath.org/classification/?q=cc%3A46-06</Classification>
+  </Problem>
+  <Problem id="13" type="msc-intersection">
+    <Classification>https://zbmath.org/classification/?q=cc%3A46B</Classification>
+    <Classification>https://zbmath.org/classification/?q=cc%3A00B25</Classification>
+  </Problem>
+  <Problem id="14" type="msc-intersection">
+    <Classification>https://zbmath.org/classification/?q=cc%3A00A</Classification>
+    <Classification>https://zbmath.org/classification/?q=cc%3A16D</Classification>
+  </Problem>
+  <Problem id="15" type="msc-intersection">
+    <Classification>https://zbmath.org/classification/?q=cc%3A37-06</Classification>
+    <Classification>https://zbmath.org/classification/?q=cc%3A57-06</Classification>
+  </Problem>
+  <Problem id="16" type="msc-intersection">
+    <Classification>https://zbmath.org/classification/?q=cc%3A91-01</Classification>
+    <Classification>https://zbmath.org/classification/?q=cc%3A62-01</Classification>
+  </Problem>
+  <Problem id="17" type="msc-intersection">
+    <Classification>https://zbmath.org/classification/?q=cc%3A03-06</Classification>
+    <Classification>https://zbmath.org/classification/?q=cc%3A00B25</Classification>
+    <Classification>https://zbmath.org/classification/?q=cc%3A68Q05</Classification>
+    <Classification>https://zbmath.org/classification/?q=cc%3A68-06</Classification>
+  </Problem>
+  <Problem id="18" type="msc-intersection">
+    <Classification>https://zbmath.org/classification/?q=cc%3A60</Classification>
+    <Classification>https://zbmath.org/classification/?q=cc%3A65-06</Classification>
+    <Classification>https://zbmath.org/classification/?q=cc%3A00B</Classification>
+  </Problem>
+  <Problem id="19" type="msc-intersection">
+    <Classification>https://zbmath.org/classification/?q=cc%3A62H30</Classification>
+    <Classification>https://zbmath.org/classification/?q=cc%3A68P01</Classification>
+  </Problem>
+  <Problem id="20" type="ancestor-collab">
+    <Year>1970</Year>
+  </Problem>
+  <Problem id="21" type="ancestor-collab">
+    <Year>1950</Year>
+  </Problem>
+  <Problem id="22" type="ancestor-collab">
+    <Year>1973</Year>
+  </Problem>
+  <Problem id="23" type="ancestor-collab">
+    <Year>1940</Year>
+  </Problem>
+  <Problem id="24" type="ancestor-collab">
+    <Year>1971</Year>
+  </Problem>
+  <Problem id="25" type="ancestor-collab">
+    <Year>1955</Year>
+  </Problem>
+  <Problem id="26" type="ancestor-collab">
+    <Year>1909</Year>
+  </Problem>
+  <Problem id="27" type="ancestor-collab">
+    <Year>1974</Year>
+  </Problem>
+  <Problem id="28" type="ancestor-collab">
+    <Year>1891</Year>
+  </Problem>
+  <Problem id="29" type="ancestor-collab">
+    <Year>1901</Year>
+  </Problem>
+</Problems>

@@ -1,0 +1,442 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Solutions><Solution id="0"><Query>
+SELECT DISTINCT ?co WHERE {
+  ?doc &lt;http://example.org/zb/hasAuthor&gt; &lt;https://zbmath.org/authors/?q=ai%3Aalhazmi.husain&gt; .
+  ?doc &lt;http://example.org/zb/hasAuthor&gt; ?co .
+  FILTER(?co != &lt;https://zbmath.org/authors/?q=ai%3Aalhazmi.husain&gt;)
+}
+</Query><Author>https://zbmath.org/authors/?q=ai%3Aali.shakir</Author><Author>https://zbmath.org/authors/?q=ai%3Akhan.abdul-nadim</Author><Author>https://zbmath.org/authors/?q=ai%3Ade-filippis.vincenzo</Author></Solution><Solution id="1"><Query>
+SELECT DISTINCT ?co WHERE {
+  ?doc &lt;http://example.org/zb/hasAuthor&gt; &lt;https://zbmath.org/authors/?q=ai%3Aalpay.daniel&gt; .
+  ?doc &lt;http://example.org/zb/hasAuthor&gt; ?co .
+  FILTER(?co != &lt;https://zbmath.org/authors/?q=ai%3Aalpay.daniel&gt;)
+}
+</Query><Author>https://zbmath.org/authors/?q=ai%3Adijksma.aad</Author><Author>https://zbmath.org/authors/?q=ai%3Arovnyak.james</Author><Author>https://zbmath.org/authors/?q=ai%3Ade-snoo.hendrik-s-v</Author><Author>https://zbmath.org/authors/?q=ai%3Abolotnikov.vladimir</Author><Author>https://zbmath.org/authors/?q=ai%3Ashapiro.michael-v</Author><Author>https://zbmath.org/authors/?q=ai%3Alanger.heinz</Author><Author>https://zbmath.org/authors/?q=ai%3Awanjala.gerald</Author><Author>https://zbmath.org/authors/?q=ai%3Acolombo.fabrizio</Author><Author>https://zbmath.org/authors/?q=ai%3Akimsey.david-p</Author><Author>https://zbmath.org/authors/?q=ai%3Asabadini.irene</Author><Author>https://zbmath.org/authors/?q=ai%3Ajorgensen.palle-e-t</Author><Author>https://zbmath.org/authors/?q=ai%3Alewkowicz.izchak</Author></Solution><Solution id="2"><Query>
+SELECT DISTINCT ?co WHERE {
+  ?doc &lt;http://example.org/zb/hasAuthor&gt; &lt;https://zbmath.org/authors/?q=ai%3Avaldes-castro.concepcion&gt; .
+  ?doc &lt;http://example.org/zb/hasAuthor&gt; ?co .
+  FILTER(?co != &lt;https://zbmath.org/authors/?q=ai%3Avaldes-castro.concepcion&gt;)
+}
+</Query><Author>https://zbmath.org/authors/?q=ai%3Amaron-dominguez.david-e</Author><Author>https://zbmath.org/authors/?q=ai%3Amelnikov.mark-s</Author></Solution><Solution id="3"><Query>
+SELECT DISTINCT ?co WHERE {
+  ?doc &lt;http://example.org/zb/hasAuthor&gt; &lt;https://zbmath.org/authors/?q=ai%3Akanovei.vladimir-g&gt; .
+  ?doc &lt;http://example.org/zb/hasAuthor&gt; ?co .
+  FILTER(?co != &lt;https://zbmath.org/authors/?q=ai%3Akanovei.vladimir-g&gt;)
+}
+</Query><Author>https://zbmath.org/authors/?q=ai%3Akatz.mikhail-g</Author><Author>https://zbmath.org/authors/?q=ai%3Akutateladze.semen-s</Author><Author>https://zbmath.org/authors/?q=ai%3Ablaszczyk.piotr</Author><Author>https://zbmath.org/authors/?q=ai%3Aborovik.alexandre-v</Author><Author>https://zbmath.org/authors/?q=ai%3Akudryk.taras-s</Author><Author>https://zbmath.org/authors/?q=ai%3Asherry.david-m</Author></Solution><Solution id="4"><Query>
+SELECT DISTINCT ?co WHERE {
+  ?doc &lt;http://example.org/zb/hasAuthor&gt; &lt;https://zbmath.org/authors/?q=ai%3Afrancis.bruce-allen&gt; .
+  ?doc &lt;http://example.org/zb/hasAuthor&gt; ?co .
+  FILTER(?co != &lt;https://zbmath.org/authors/?q=ai%3Afrancis.bruce-allen&gt;)
+}
+</Query><Author>https://zbmath.org/authors/?q=ai%3Afeintuch.avraham</Author><Author>https://zbmath.org/authors/?q=ai%3Azames.george</Author><Author>https://zbmath.org/authors/?q=ai%3Ahelton.john-william</Author></Solution><Solution id="5"><Query>
+SELECT DISTINCT ?co WHERE {
+  ?doc &lt;http://example.org/zb/hasAuthor&gt; &lt;https://zbmath.org/authors/?q=ai%3Anguetseng.gabriel&gt; .
+  ?doc &lt;http://example.org/zb/hasAuthor&gt; ?co .
+  FILTER(?co != &lt;https://zbmath.org/authors/?q=ai%3Anguetseng.gabriel&gt;)
+}
+</Query><Author>https://zbmath.org/authors/?q=ai%3Awoukeng.jean-louis</Author><Author>https://zbmath.org/authors/?q=ai%3Asigning.lazarus</Author><Author>https://zbmath.org/authors/?q=ai%3Alukkassen.dag</Author><Author>https://zbmath.org/authors/?q=ai%3Annang.hubert</Author><Author>https://zbmath.org/authors/?q=ai%3Awall.peter</Author><Author>https://zbmath.org/authors/?q=ai%3Asango.mamadou</Author><Author>https://zbmath.org/authors/?q=ai%3Asvanstedt.nils-e-m</Author><Author>https://zbmath.org/authors/?q=ai%3Ashowalter.ralph-e</Author><Author>https://zbmath.org/authors/?q=ai%3Akenne.rodrigue-b</Author></Solution><Solution id="6"><Query>
+SELECT DISTINCT ?co WHERE {
+  ?doc &lt;http://example.org/zb/hasAuthor&gt; &lt;https://zbmath.org/authors/?q=ai%3Ali.yongning&gt; .
+  ?doc &lt;http://example.org/zb/hasAuthor&gt; ?co .
+  FILTER(?co != &lt;https://zbmath.org/authors/?q=ai%3Ali.yongning&gt;)
+}
+</Query><Author>https://zbmath.org/authors/?q=ai%3Ading.xuanhao</Author><Author>https://zbmath.org/authors/?q=ai%3Asang.yuanqi</Author></Solution><Solution id="7"><Query>
+SELECT DISTINCT ?co WHERE {
+  ?doc &lt;http://example.org/zb/hasAuthor&gt; &lt;https://zbmath.org/authors/?q=ai%3Akrein.mark-grigorevich&gt; .
+  ?doc &lt;http://example.org/zb/hasAuthor&gt; ?co .
+  FILTER(?co != &lt;https://zbmath.org/authors/?q=ai%3Akrein.mark-grigorevich&gt;)
+}
+</Query><Author>https://zbmath.org/authors/?q=ai%3Aspitkovsky.ilya-matvey</Author><Author>https://zbmath.org/authors/?q=ai%3Aarov.damir-zyamovich</Author><Author>https://zbmath.org/authors/?q=ai%3Aadamyan.vadym-movsesovych</Author><Author>https://zbmath.org/authors/?q=ai%3Anudelman.p-ja</Author></Solution><Solution id="8"><Query>
+SELECT DISTINCT ?co WHERE {
+  ?doc &lt;http://example.org/zb/hasAuthor&gt; &lt;https://zbmath.org/authors/?q=ai%3Aoi.shiho&gt; .
+  ?doc &lt;http://example.org/zb/hasAuthor&gt; ?co .
+  FILTER(?co != &lt;https://zbmath.org/authors/?q=ai%3Aoi.shiho&gt;)
+}
+</Query><Author>https://zbmath.org/authors/?q=ai%3Ahatori.osamu</Author><Author>https://zbmath.org/authors/?q=ai%3Atakagi.hiroyuki</Author><Author>https://zbmath.org/authors/?q=ai%3Akawamura.kazuhiro</Author></Solution><Solution id="9"><Query>
+SELECT DISTINCT ?co WHERE {
+  ?doc &lt;http://example.org/zb/hasAuthor&gt; &lt;https://zbmath.org/authors/?q=ai%3Aspronk.nico&gt; .
+  ?doc &lt;http://example.org/zb/hasAuthor&gt; ?co .
+  FILTER(?co != &lt;https://zbmath.org/authors/?q=ai%3Aspronk.nico&gt;)
+}
+</Query><Author>https://zbmath.org/authors/?q=ai%3Aforrest.brian-e</Author><Author>https://zbmath.org/authors/?q=ai%3Asamei.ebrahim</Author><Author>https://zbmath.org/authors/?q=ai%3Alee.hun-hee</Author><Author>https://zbmath.org/authors/?q=ai%3Aludwig.jean</Author><Author>https://zbmath.org/authors/?q=ai%3Aoztop.serap</Author><Author>https://zbmath.org/authors/?q=ai%3Akaniuth.eberhard</Author><Author>https://zbmath.org/authors/?q=ai%3Alau.anthony-to-ming</Author><Author>https://zbmath.org/authors/?q=ai%3Arunde.volker</Author><Author>https://zbmath.org/authors/?q=ai%3Acheng.yin-hei</Author><Author>https://zbmath.org/authors/?q=ai%3Aalaghmandan.mahmood</Author><Author>https://zbmath.org/authors/?q=ai%3Astokke.ross</Author></Solution><Solution id="10"><Query>
+SELECT DISTINCT ?doc WHERE {
+  ?doc &lt;http://example.org/zb/hasMSC&gt; ?any .
+  
+  FILTER EXISTS {
+    ?doc &lt;http://example.org/zb/hasMSC&gt; ?c .
+    FILTER( ?c = &lt;https://zbmath.org/classification/?q=cc%3A46F25&gt; || EXISTS { ?c (&lt;http://example.org/zb/subClassOf&gt;)* &lt;https://zbmath.org/classification/?q=cc%3A46F25&gt; } )
+  }
+
+  FILTER EXISTS {
+    ?doc &lt;http://example.org/zb/hasMSC&gt; ?c .
+    FILTER( ?c = &lt;https://zbmath.org/classification/?q=cc%3A46J10&gt; || EXISTS { ?c (&lt;http://example.org/zb/subClassOf&gt;)* &lt;https://zbmath.org/classification/?q=cc%3A46J10&gt; } )
+  }
+
+}
+</Query><Paper>https://zbmath.org/?q=an%3A3719437</Paper><Paper>https://zbmath.org/?q=an%3A3719438</Paper><Paper>https://zbmath.org/?q=an%3A3719439</Paper><Paper>https://zbmath.org/?q=an%3A3685812</Paper></Solution><Solution id="11"><Query>
+SELECT DISTINCT ?doc WHERE {
+  ?doc &lt;http://example.org/zb/hasMSC&gt; ?any .
+  
+  FILTER EXISTS {
+    ?doc &lt;http://example.org/zb/hasMSC&gt; ?c .
+    FILTER( ?c = &lt;https://zbmath.org/classification/?q=cc%3A13A99&gt; || EXISTS { ?c (&lt;http://example.org/zb/subClassOf&gt;)* &lt;https://zbmath.org/classification/?q=cc%3A13A99&gt; } )
+  }
+
+}
+</Query><Paper>https://zbmath.org/?q=an%3A5252229</Paper><Paper>https://zbmath.org/?q=an%3A5295363</Paper><Paper>https://zbmath.org/?q=an%3A21881</Paper></Solution><Solution id="12"><Query>
+SELECT DISTINCT ?doc WHERE {
+  ?doc &lt;http://example.org/zb/hasMSC&gt; ?any .
+  
+  FILTER EXISTS {
+    ?doc &lt;http://example.org/zb/hasMSC&gt; ?c .
+    FILTER( ?c = &lt;https://zbmath.org/classification/?q=cc%3A46J&gt; || EXISTS { ?c (&lt;http://example.org/zb/subClassOf&gt;)* &lt;https://zbmath.org/classification/?q=cc%3A46J&gt; } )
+  }
+
+  FILTER EXISTS {
+    ?doc &lt;http://example.org/zb/hasMSC&gt; ?c .
+    FILTER( ?c = &lt;https://zbmath.org/classification/?q=cc%3A46B99&gt; || EXISTS { ?c (&lt;http://example.org/zb/subClassOf&gt;)* &lt;https://zbmath.org/classification/?q=cc%3A46B99&gt; } )
+  }
+
+  FILTER EXISTS {
+    ?doc &lt;http://example.org/zb/hasMSC&gt; ?c .
+    FILTER( ?c = &lt;https://zbmath.org/classification/?q=cc%3A46E&gt; || EXISTS { ?c (&lt;http://example.org/zb/subClassOf&gt;)* &lt;https://zbmath.org/classification/?q=cc%3A46E&gt; } )
+  }
+
+}
+</Query><Paper>https://zbmath.org/?q=an%3A3416481</Paper><Paper>https://zbmath.org/?q=an%3A3459415</Paper><Paper>https://zbmath.org/?q=an%3A3464278</Paper><Paper>https://zbmath.org/?q=an%3A3576151</Paper></Solution><Solution id="13"><Query>
+SELECT DISTINCT ?doc WHERE {
+  ?doc &lt;http://example.org/zb/hasMSC&gt; ?any .
+  
+  FILTER EXISTS {
+    ?doc &lt;http://example.org/zb/hasMSC&gt; ?c .
+    FILTER( ?c = &lt;https://zbmath.org/classification/?q=cc%3A46B&gt; || EXISTS { ?c (&lt;http://example.org/zb/subClassOf&gt;)* &lt;https://zbmath.org/classification/?q=cc%3A46B&gt; } )
+  }
+
+  FILTER EXISTS {
+    ?doc &lt;http://example.org/zb/hasMSC&gt; ?c .
+    FILTER( ?c = &lt;https://zbmath.org/classification/?q=cc%3A03&gt; || EXISTS { ?c (&lt;http://example.org/zb/subClassOf&gt;)* &lt;https://zbmath.org/classification/?q=cc%3A03&gt; } )
+  }
+
+  FILTER EXISTS {
+    ?doc &lt;http://example.org/zb/hasMSC&gt; ?c .
+    FILTER( ?c = &lt;https://zbmath.org/classification/?q=cc%3A47A15&gt; || EXISTS { ?c (&lt;http://example.org/zb/subClassOf&gt;)* &lt;https://zbmath.org/classification/?q=cc%3A47A15&gt; } )
+  }
+
+}
+</Query><Paper>https://zbmath.org/?q=an%3A5312008</Paper><Paper>https://zbmath.org/?q=an%3A3554894</Paper></Solution><Solution id="14"><Query>
+SELECT DISTINCT ?doc WHERE {
+  ?doc &lt;http://example.org/zb/hasMSC&gt; ?any .
+  
+  FILTER EXISTS {
+    ?doc &lt;http://example.org/zb/hasMSC&gt; ?c .
+    FILTER( ?c = &lt;https://zbmath.org/classification/?q=cc%3A46J&gt; || EXISTS { ?c (&lt;http://example.org/zb/subClassOf&gt;)* &lt;https://zbmath.org/classification/?q=cc%3A46J&gt; } )
+  }
+
+  FILTER EXISTS {
+    ?doc &lt;http://example.org/zb/hasMSC&gt; ?c .
+    FILTER( ?c = &lt;https://zbmath.org/classification/?q=cc%3A46H10&gt; || EXISTS { ?c (&lt;http://example.org/zb/subClassOf&gt;)* &lt;https://zbmath.org/classification/?q=cc%3A46H10&gt; } )
+  }
+
+  FILTER EXISTS {
+    ?doc &lt;http://example.org/zb/hasMSC&gt; ?c .
+    FILTER( ?c = &lt;https://zbmath.org/classification/?q=cc%3A46E&gt; || EXISTS { ?c (&lt;http://example.org/zb/subClassOf&gt;)* &lt;https://zbmath.org/classification/?q=cc%3A46E&gt; } )
+  }
+
+}
+</Query><Paper>https://zbmath.org/?q=an%3A3597363</Paper><Paper>https://zbmath.org/?q=an%3A3516090</Paper><Paper>https://zbmath.org/?q=an%3A3581101</Paper><Paper>https://zbmath.org/?q=an%3A3359195</Paper><Paper>https://zbmath.org/?q=an%3A3359196</Paper><Paper>https://zbmath.org/?q=an%3A3371032</Paper><Paper>https://zbmath.org/?q=an%3A2128867</Paper><Paper>https://zbmath.org/?q=an%3A1218420</Paper><Paper>https://zbmath.org/?q=an%3A3732676</Paper><Paper>https://zbmath.org/?q=an%3A3781843</Paper><Paper>https://zbmath.org/?q=an%3A7010875</Paper><Paper>https://zbmath.org/?q=an%3A3710799</Paper><Paper>https://zbmath.org/?q=an%3A5058586</Paper><Paper>https://zbmath.org/?q=an%3A3462569</Paper><Paper>https://zbmath.org/?q=an%3A611595</Paper><Paper>https://zbmath.org/?q=an%3A6621472</Paper><Paper>https://zbmath.org/?q=an%3A894088</Paper><Paper>https://zbmath.org/?q=an%3A3493391</Paper></Solution><Solution id="15"><Query>
+SELECT DISTINCT ?doc WHERE {
+  ?doc &lt;http://example.org/zb/hasMSC&gt; ?any .
+  
+  FILTER EXISTS {
+    ?doc &lt;http://example.org/zb/hasMSC&gt; ?c .
+    FILTER( ?c = &lt;https://zbmath.org/classification/?q=cc%3A46J15&gt; || EXISTS { ?c (&lt;http://example.org/zb/subClassOf&gt;)* &lt;https://zbmath.org/classification/?q=cc%3A46J15&gt; } )
+  }
+
+  FILTER EXISTS {
+    ?doc &lt;http://example.org/zb/hasMSC&gt; ?c .
+    FILTER( ?c = &lt;https://zbmath.org/classification/?q=cc%3A46H05&gt; || EXISTS { ?c (&lt;http://example.org/zb/subClassOf&gt;)* &lt;https://zbmath.org/classification/?q=cc%3A46H05&gt; } )
+  }
+
+}
+</Query><Paper>https://zbmath.org/?q=an%3A6474635</Paper><Paper>https://zbmath.org/?q=an%3A3462564</Paper><Paper>https://zbmath.org/?q=an%3A4038530</Paper><Paper>https://zbmath.org/?q=an%3A179342</Paper><Paper>https://zbmath.org/?q=an%3A3672960</Paper><Paper>https://zbmath.org/?q=an%3A3886543</Paper><Paper>https://zbmath.org/?q=an%3A3360790</Paper><Paper>https://zbmath.org/?q=an%3A3901443</Paper><Paper>https://zbmath.org/?q=an%3A3886570</Paper><Paper>https://zbmath.org/?q=an%3A4105616</Paper><Paper>https://zbmath.org/?q=an%3A3554899</Paper><Paper>https://zbmath.org/?q=an%3A4034420</Paper><Paper>https://zbmath.org/?q=an%3A3877788</Paper><Paper>https://zbmath.org/?q=an%3A3745858</Paper><Paper>https://zbmath.org/?q=an%3A3785603</Paper><Paper>https://zbmath.org/?q=an%3A3561921</Paper><Paper>https://zbmath.org/?q=an%3A3584393</Paper><Paper>https://zbmath.org/?q=an%3A3645782</Paper><Paper>https://zbmath.org/?q=an%3A5573079</Paper><Paper>https://zbmath.org/?q=an%3A3946916</Paper><Paper>https://zbmath.org/?q=an%3A3770375</Paper><Paper>https://zbmath.org/?q=an%3A3822471</Paper><Paper>https://zbmath.org/?q=an%3A28283</Paper><Paper>https://zbmath.org/?q=an%3A4186390</Paper><Paper>https://zbmath.org/?q=an%3A3476144</Paper><Paper>https://zbmath.org/?q=an%3A1045814</Paper><Paper>https://zbmath.org/?q=an%3A1127556</Paper><Paper>https://zbmath.org/?q=an%3A617293</Paper><Paper>https://zbmath.org/?q=an%3A3508606</Paper><Paper>https://zbmath.org/?q=an%3A3528951</Paper><Paper>https://zbmath.org/?q=an%3A3553211</Paper><Paper>https://zbmath.org/?q=an%3A919878</Paper><Paper>https://zbmath.org/?q=an%3A3707149</Paper><Paper>https://zbmath.org/?q=an%3A3707150</Paper><Paper>https://zbmath.org/?q=an%3A3707151</Paper><Paper>https://zbmath.org/?q=an%3A3716208</Paper></Solution><Solution id="16"><Query>
+SELECT DISTINCT ?doc WHERE {
+  ?doc &lt;http://example.org/zb/hasMSC&gt; ?any .
+  
+  FILTER EXISTS {
+    ?doc &lt;http://example.org/zb/hasMSC&gt; ?c .
+    FILTER( ?c = &lt;https://zbmath.org/classification/?q=cc%3A47B20&gt; || EXISTS { ?c (&lt;http://example.org/zb/subClassOf&gt;)* &lt;https://zbmath.org/classification/?q=cc%3A47B20&gt; } )
+  }
+
+  FILTER EXISTS {
+    ?doc &lt;http://example.org/zb/hasMSC&gt; ?c .
+    FILTER( ?c = &lt;https://zbmath.org/classification/?q=cc%3A30&gt; || EXISTS { ?c (&lt;http://example.org/zb/subClassOf&gt;)* &lt;https://zbmath.org/classification/?q=cc%3A30&gt; } )
+  }
+
+  FILTER EXISTS {
+    ?doc &lt;http://example.org/zb/hasMSC&gt; ?c .
+    FILTER( ?c = &lt;https://zbmath.org/classification/?q=cc%3A46J15&gt; || EXISTS { ?c (&lt;http://example.org/zb/subClassOf&gt;)* &lt;https://zbmath.org/classification/?q=cc%3A46J15&gt; } )
+  }
+
+}
+</Query><Paper>https://zbmath.org/?q=an%3A6284983</Paper><Paper>https://zbmath.org/?q=an%3A6582995</Paper><Paper>https://zbmath.org/?q=an%3A4096188</Paper><Paper>https://zbmath.org/?q=an%3A3462531</Paper><Paper>https://zbmath.org/?q=an%3A3672997</Paper><Paper>https://zbmath.org/?q=an%3A3937866</Paper><Paper>https://zbmath.org/?q=an%3A3394874</Paper><Paper>https://zbmath.org/?q=an%3A3522654</Paper><Paper>https://zbmath.org/?q=an%3A784587</Paper><Paper>https://zbmath.org/?q=an%3A3500540</Paper><Paper>https://zbmath.org/?q=an%3A3546328</Paper></Solution><Solution id="17"><Query>
+SELECT DISTINCT ?doc WHERE {
+  ?doc &lt;http://example.org/zb/hasMSC&gt; ?any .
+  
+  FILTER EXISTS {
+    ?doc &lt;http://example.org/zb/hasMSC&gt; ?c .
+    FILTER( ?c = &lt;https://zbmath.org/classification/?q=cc%3A46J10&gt; || EXISTS { ?c (&lt;http://example.org/zb/subClassOf&gt;)* &lt;https://zbmath.org/classification/?q=cc%3A46J10&gt; } )
+  }
+
+  FILTER EXISTS {
+    ?doc &lt;http://example.org/zb/hasMSC&gt; ?c .
+    FILTER( ?c = &lt;https://zbmath.org/classification/?q=cc%3A43A20&gt; || EXISTS { ?c (&lt;http://example.org/zb/subClassOf&gt;)* &lt;https://zbmath.org/classification/?q=cc%3A43A20&gt; } )
+  }
+
+}
+</Query><Paper>https://zbmath.org/?q=an%3A6303631</Paper><Paper>https://zbmath.org/?q=an%3A3981451</Paper><Paper>https://zbmath.org/?q=an%3A3406602</Paper><Paper>https://zbmath.org/?q=an%3A3410005</Paper><Paper>https://zbmath.org/?q=an%3A870018</Paper><Paper>https://zbmath.org/?q=an%3A5161622</Paper><Paper>https://zbmath.org/?q=an%3A2209022</Paper><Paper>https://zbmath.org/?q=an%3A4194422</Paper><Paper>https://zbmath.org/?q=an%3A5951121</Paper><Paper>https://zbmath.org/?q=an%3A5734841</Paper><Paper>https://zbmath.org/?q=an%3A5044616</Paper><Paper>https://zbmath.org/?q=an%3A1223537</Paper><Paper>https://zbmath.org/?q=an%3A1415052</Paper><Paper>https://zbmath.org/?q=an%3A4006932</Paper><Paper>https://zbmath.org/?q=an%3A2216919</Paper><Paper>https://zbmath.org/?q=an%3A5708570</Paper><Paper>https://zbmath.org/?q=an%3A5554324</Paper><Paper>https://zbmath.org/?q=an%3A1681009</Paper><Paper>https://zbmath.org/?q=an%3A6056009</Paper><Paper>https://zbmath.org/?q=an%3A5560038</Paper><Paper>https://zbmath.org/?q=an%3A3721469</Paper><Paper>https://zbmath.org/?q=an%3A3674693</Paper><Paper>https://zbmath.org/?q=an%3A3693885</Paper><Paper>https://zbmath.org/?q=an%3A5795221</Paper><Paper>https://zbmath.org/?q=an%3A6099609</Paper><Paper>https://zbmath.org/?q=an%3A6339716</Paper><Paper>https://zbmath.org/?q=an%3A6433973</Paper><Paper>https://zbmath.org/?q=an%3A2105324</Paper><Paper>https://zbmath.org/?q=an%3A7152592</Paper><Paper>https://zbmath.org/?q=an%3A1223535</Paper><Paper>https://zbmath.org/?q=an%3A3742000</Paper><Paper>https://zbmath.org/?q=an%3A3988003</Paper><Paper>https://zbmath.org/?q=an%3A3783712</Paper><Paper>https://zbmath.org/?q=an%3A3789236</Paper><Paper>https://zbmath.org/?q=an%3A3808319</Paper><Paper>https://zbmath.org/?q=an%3A3814270</Paper><Paper>https://zbmath.org/?q=an%3A3820464</Paper><Paper>https://zbmath.org/?q=an%3A3838643</Paper><Paper>https://zbmath.org/?q=an%3A4155213</Paper><Paper>https://zbmath.org/?q=an%3A4155214</Paper><Paper>https://zbmath.org/?q=an%3A4155221</Paper><Paper>https://zbmath.org/?q=an%3A2242913</Paper><Paper>https://zbmath.org/?q=an%3A3372728</Paper><Paper>https://zbmath.org/?q=an%3A3386370</Paper><Paper>https://zbmath.org/?q=an%3A6938293</Paper><Paper>https://zbmath.org/?q=an%3A3406618</Paper><Paper>https://zbmath.org/?q=an%3A1011047</Paper><Paper>https://zbmath.org/?q=an%3A540629</Paper><Paper>https://zbmath.org/?q=an%3A3538239</Paper><Paper>https://zbmath.org/?q=an%3A1625052</Paper><Paper>https://zbmath.org/?q=an%3A1786359</Paper><Paper>https://zbmath.org/?q=an%3A1803207</Paper><Paper>https://zbmath.org/?q=an%3A1818795</Paper><Paper>https://zbmath.org/?q=an%3A1824699</Paper><Paper>https://zbmath.org/?q=an%3A1832431</Paper><Paper>https://zbmath.org/?q=an%3A1888369</Paper><Paper>https://zbmath.org/?q=an%3A1566149</Paper><Paper>https://zbmath.org/?q=an%3A5039616</Paper><Paper>https://zbmath.org/?q=an%3A5202828</Paper><Paper>https://zbmath.org/?q=an%3A5868863</Paper><Paper>https://zbmath.org/?q=an%3A5216385</Paper><Paper>https://zbmath.org/?q=an%3A6121270</Paper></Solution><Solution id="18"><Query>
+SELECT DISTINCT ?doc WHERE {
+  ?doc &lt;http://example.org/zb/hasMSC&gt; ?any .
+  
+  FILTER EXISTS {
+    ?doc &lt;http://example.org/zb/hasMSC&gt; ?c .
+    FILTER( ?c = &lt;https://zbmath.org/classification/?q=cc%3A47B35&gt; || EXISTS { ?c (&lt;http://example.org/zb/subClassOf&gt;)* &lt;https://zbmath.org/classification/?q=cc%3A47B35&gt; } )
+  }
+
+  FILTER EXISTS {
+    ?doc &lt;http://example.org/zb/hasMSC&gt; ?c .
+    FILTER( ?c = &lt;https://zbmath.org/classification/?q=cc%3A46E&gt; || EXISTS { ?c (&lt;http://example.org/zb/subClassOf&gt;)* &lt;https://zbmath.org/classification/?q=cc%3A46E&gt; } )
+  }
+
+}
+</Query><Paper>https://zbmath.org/?q=an%3A3579476</Paper><Paper>https://zbmath.org/?q=an%3A7241193</Paper><Paper>https://zbmath.org/?q=an%3A1986374</Paper><Paper>https://zbmath.org/?q=an%3A1187005</Paper><Paper>https://zbmath.org/?q=an%3A4073791</Paper><Paper>https://zbmath.org/?q=an%3A4075892</Paper><Paper>https://zbmath.org/?q=an%3A67265</Paper><Paper>https://zbmath.org/?q=an%3A3401618</Paper><Paper>https://zbmath.org/?q=an%3A3574455</Paper><Paper>https://zbmath.org/?q=an%3A902821</Paper><Paper>https://zbmath.org/?q=an%3A5649014</Paper><Paper>https://zbmath.org/?q=an%3A5866027</Paper><Paper>https://zbmath.org/?q=an%3A5355997</Paper><Paper>https://zbmath.org/?q=an%3A1187012</Paper><Paper>https://zbmath.org/?q=an%3A38492</Paper><Paper>https://zbmath.org/?q=an%3A4190482</Paper><Paper>https://zbmath.org/?q=an%3A3359219</Paper><Paper>https://zbmath.org/?q=an%3A3394853</Paper><Paper>https://zbmath.org/?q=an%3A436617</Paper><Paper>https://zbmath.org/?q=an%3A1004573</Paper><Paper>https://zbmath.org/?q=an%3A1113542</Paper><Paper>https://zbmath.org/?q=an%3A3579475</Paper><Paper>https://zbmath.org/?q=an%3A833803</Paper><Paper>https://zbmath.org/?q=an%3A7237962</Paper><Paper>https://zbmath.org/?q=an%3A1355911</Paper><Paper>https://zbmath.org/?q=an%3A4014521</Paper><Paper>https://zbmath.org/?q=an%3A4217954</Paper><Paper>https://zbmath.org/?q=an%3A617785</Paper><Paper>https://zbmath.org/?q=an%3A4048052</Paper><Paper>https://zbmath.org/?q=an%3A7298634</Paper><Paper>https://zbmath.org/?q=an%3A5976175</Paper><Paper>https://zbmath.org/?q=an%3A6662982</Paper><Paper>https://zbmath.org/?q=an%3A1548312</Paper><Paper>https://zbmath.org/?q=an%3A6966980</Paper><Paper>https://zbmath.org/?q=an%3A4105652</Paper><Paper>https://zbmath.org/?q=an%3A19749</Paper><Paper>https://zbmath.org/?q=an%3A1661237</Paper><Paper>https://zbmath.org/?q=an%3A6881306</Paper><Paper>https://zbmath.org/?q=an%3A1955485</Paper><Paper>https://zbmath.org/?q=an%3A843245</Paper><Paper>https://zbmath.org/?q=an%3A4124430</Paper><Paper>https://zbmath.org/?q=an%3A5152913</Paper><Paper>https://zbmath.org/?q=an%3A772926</Paper><Paper>https://zbmath.org/?q=an%3A2190110</Paper><Paper>https://zbmath.org/?q=an%3A1187007</Paper><Paper>https://zbmath.org/?q=an%3A6575026</Paper><Paper>https://zbmath.org/?q=an%3A1094020</Paper><Paper>https://zbmath.org/?q=an%3A1789687</Paper><Paper>https://zbmath.org/?q=an%3A7028553</Paper><Paper>https://zbmath.org/?q=an%3A3890189</Paper><Paper>https://zbmath.org/?q=an%3A3935802</Paper><Paper>https://zbmath.org/?q=an%3A3757119</Paper><Paper>https://zbmath.org/?q=an%3A1475143</Paper><Paper>https://zbmath.org/?q=an%3A571871</Paper><Paper>https://zbmath.org/?q=an%3A3509262</Paper><Paper>https://zbmath.org/?q=an%3A1719578</Paper><Paper>https://zbmath.org/?q=an%3A3917056</Paper><Paper>https://zbmath.org/?q=an%3A1542105</Paper></Solution><Solution id="19"><Query>
+SELECT DISTINCT ?doc WHERE {
+  ?doc &lt;http://example.org/zb/hasMSC&gt; ?any .
+  
+  FILTER EXISTS {
+    ?doc &lt;http://example.org/zb/hasMSC&gt; ?c .
+    FILTER( ?c = &lt;https://zbmath.org/classification/?q=cc%3A46B&gt; || EXISTS { ?c (&lt;http://example.org/zb/subClassOf&gt;)* &lt;https://zbmath.org/classification/?q=cc%3A46B&gt; } )
+  }
+
+  FILTER EXISTS {
+    ?doc &lt;http://example.org/zb/hasMSC&gt; ?c .
+    FILTER( ?c = &lt;https://zbmath.org/classification/?q=cc%3A46L&gt; || EXISTS { ?c (&lt;http://example.org/zb/subClassOf&gt;)* &lt;https://zbmath.org/classification/?q=cc%3A46L&gt; } )
+  }
+
+  FILTER EXISTS {
+    ?doc &lt;http://example.org/zb/hasMSC&gt; ?c .
+    FILTER( ?c = &lt;https://zbmath.org/classification/?q=cc%3A46J10&gt; || EXISTS { ?c (&lt;http://example.org/zb/subClassOf&gt;)* &lt;https://zbmath.org/classification/?q=cc%3A46J10&gt; } )
+  }
+
+}
+</Query><Paper>https://zbmath.org/?q=an%3A6576462</Paper><Paper>https://zbmath.org/?q=an%3A6102121</Paper><Paper>https://zbmath.org/?q=an%3A1449927</Paper><Paper>https://zbmath.org/?q=an%3A1605279</Paper><Paper>https://zbmath.org/?q=an%3A7086624</Paper><Paper>https://zbmath.org/?q=an%3A5507146</Paper><Paper>https://zbmath.org/?q=an%3A5810264</Paper><Paper>https://zbmath.org/?q=an%3A5390</Paper><Paper>https://zbmath.org/?q=an%3A152024</Paper></Solution><Solution id="20"><Query>
+PREFIX wdt: &lt;http://www.wikidata.org/prop/direct/&gt;
+SELECT DISTINCT ?doc WHERE {
+  # year match (datatype-independent)
+  ?doc &lt;http://example.org/zb/year&gt; ?y .
+  FILTER(STR(?y) = "1975")
+
+  # two different coauthors
+  ?doc &lt;http://example.org/zb/hasAuthor&gt; ?a .
+  ?doc &lt;http://example.org/zb/hasAuthor&gt; ?b .
+  FILTER(?a != ?b)
+
+  # Wikidata persons mapped via full zbMATH author URI
+  ?wa wdt:P1556 ?a .
+  ?wb wdt:P1556 ?b .
+
+  # advisor -&gt; student transitive closure
+  FILTER( EXISTS { ?wa (wdt:P185)+ ?wb } || EXISTS { ?wb (wdt:P185)+ ?wa } )
+}
+
+
+</Query><Paper>https://zbmath.org/?q=an%3A3481286</Paper><Paper>https://zbmath.org/?q=an%3A3481287</Paper></Solution><Solution id="21"><Query>
+PREFIX wdt: &lt;http://www.wikidata.org/prop/direct/&gt;
+SELECT DISTINCT ?doc WHERE {
+  # year match (datatype-independent)
+  ?doc &lt;http://example.org/zb/year&gt; ?y .
+  FILTER(STR(?y) = "1976")
+
+  # two different coauthors
+  ?doc &lt;http://example.org/zb/hasAuthor&gt; ?a .
+  ?doc &lt;http://example.org/zb/hasAuthor&gt; ?b .
+  FILTER(?a != ?b)
+
+  # Wikidata persons mapped via full zbMATH author URI
+  ?wa wdt:P1556 ?a .
+  ?wb wdt:P1556 ?b .
+
+  # advisor -&gt; student transitive closure
+  FILTER( EXISTS { ?wa (wdt:P185)+ ?wb } || EXISTS { ?wb (wdt:P185)+ ?wa } )
+}
+
+
+</Query><Paper>https://zbmath.org/?q=an%3A3556721</Paper><Paper>https://zbmath.org/?q=an%3A3533545</Paper><Paper>https://zbmath.org/?q=an%3A3535162</Paper></Solution><Solution id="22"><Query>
+PREFIX wdt: &lt;http://www.wikidata.org/prop/direct/&gt;
+SELECT DISTINCT ?doc WHERE {
+  # year match (datatype-independent)
+  ?doc &lt;http://example.org/zb/year&gt; ?y .
+  FILTER(STR(?y) = "1977")
+
+  # two different coauthors
+  ?doc &lt;http://example.org/zb/hasAuthor&gt; ?a .
+  ?doc &lt;http://example.org/zb/hasAuthor&gt; ?b .
+  FILTER(?a != ?b)
+
+  # Wikidata persons mapped via full zbMATH author URI
+  ?wa wdt:P1556 ?a .
+  ?wb wdt:P1556 ?b .
+
+  # advisor -&gt; student transitive closure
+  FILTER( EXISTS { ?wa (wdt:P185)+ ?wb } || EXISTS { ?wb (wdt:P185)+ ?wa } )
+}
+
+
+</Query><Paper>https://zbmath.org/?q=an%3A3574455</Paper><Paper>https://zbmath.org/?q=an%3A3582716</Paper></Solution><Solution id="23"><Query>
+PREFIX wdt: &lt;http://www.wikidata.org/prop/direct/&gt;
+SELECT DISTINCT ?doc WHERE {
+  # year match (datatype-independent)
+  ?doc &lt;http://example.org/zb/year&gt; ?y .
+  FILTER(STR(?y) = "1979")
+
+  # two different coauthors
+  ?doc &lt;http://example.org/zb/hasAuthor&gt; ?a .
+  ?doc &lt;http://example.org/zb/hasAuthor&gt; ?b .
+  FILTER(?a != ?b)
+
+  # Wikidata persons mapped via full zbMATH author URI
+  ?wa wdt:P1556 ?a .
+  ?wb wdt:P1556 ?b .
+
+  # advisor -&gt; student transitive closure
+  FILTER( EXISTS { ?wa (wdt:P185)+ ?wb } || EXISTS { ?wb (wdt:P185)+ ?wa } )
+}
+
+
+</Query><Paper>https://zbmath.org/?q=an%3A3703439</Paper><Paper>https://zbmath.org/?q=an%3A3692056</Paper></Solution><Solution id="24"><Query>
+PREFIX wdt: &lt;http://www.wikidata.org/prop/direct/&gt;
+SELECT DISTINCT ?doc WHERE {
+  # year match (datatype-independent)
+  ?doc &lt;http://example.org/zb/year&gt; ?y .
+  FILTER(STR(?y) = "1974")
+
+  # two different coauthors
+  ?doc &lt;http://example.org/zb/hasAuthor&gt; ?a .
+  ?doc &lt;http://example.org/zb/hasAuthor&gt; ?b .
+  FILTER(?a != ?b)
+
+  # Wikidata persons mapped via full zbMATH author URI
+  ?wa wdt:P1556 ?a .
+  ?wb wdt:P1556 ?b .
+
+  # advisor -&gt; student transitive closure
+  FILTER( EXISTS { ?wa (wdt:P185)+ ?wb } || EXISTS { ?wb (wdt:P185)+ ?wa } )
+}
+
+
+</Query><Paper>https://zbmath.org/?q=an%3A3471096</Paper></Solution><Solution id="25"><Query>
+PREFIX wdt: &lt;http://www.wikidata.org/prop/direct/&gt;
+SELECT DISTINCT ?doc WHERE {
+  # year match (datatype-independent)
+  ?doc &lt;http://example.org/zb/year&gt; ?y .
+  FILTER(STR(?y) = "1971")
+
+  # two different coauthors
+  ?doc &lt;http://example.org/zb/hasAuthor&gt; ?a .
+  ?doc &lt;http://example.org/zb/hasAuthor&gt; ?b .
+  FILTER(?a != ?b)
+
+  # Wikidata persons mapped via full zbMATH author URI
+  ?wa wdt:P1556 ?a .
+  ?wb wdt:P1556 ?b .
+
+  # advisor -&gt; student transitive closure
+  FILTER( EXISTS { ?wa (wdt:P185)+ ?wb } || EXISTS { ?wb (wdt:P185)+ ?wa } )
+}
+
+
+</Query><Paper>https://zbmath.org/?q=an%3A3355775</Paper><Paper>https://zbmath.org/?q=an%3A3384830</Paper><Paper>https://zbmath.org/?q=an%3A3365842</Paper></Solution><Solution id="26"><Query>
+PREFIX wdt: &lt;http://www.wikidata.org/prop/direct/&gt;
+SELECT DISTINCT ?doc WHERE {
+  # year match (datatype-independent)
+  ?doc &lt;http://example.org/zb/year&gt; ?y .
+  FILTER(STR(?y) = "1973")
+
+  # two different coauthors
+  ?doc &lt;http://example.org/zb/hasAuthor&gt; ?a .
+  ?doc &lt;http://example.org/zb/hasAuthor&gt; ?b .
+  FILTER(?a != ?b)
+
+  # Wikidata persons mapped via full zbMATH author URI
+  ?wa wdt:P1556 ?a .
+  ?wb wdt:P1556 ?b .
+
+  # advisor -&gt; student transitive closure
+  FILTER( EXISTS { ?wa (wdt:P185)+ ?wb } || EXISTS { ?wb (wdt:P185)+ ?wa } )
+}
+
+
+</Query><Paper>https://zbmath.org/?q=an%3A3416537</Paper><Paper>https://zbmath.org/?q=an%3A3408362</Paper><Paper>https://zbmath.org/?q=an%3A3423076</Paper><Paper>https://zbmath.org/?q=an%3A3410056</Paper><Paper>https://zbmath.org/?q=an%3A3447187</Paper></Solution><Solution id="27"><Query>
+PREFIX wdt: &lt;http://www.wikidata.org/prop/direct/&gt;
+SELECT DISTINCT ?doc WHERE {
+  # year match (datatype-independent)
+  ?doc &lt;http://example.org/zb/year&gt; ?y .
+  FILTER(STR(?y) = "1978")
+
+  # two different coauthors
+  ?doc &lt;http://example.org/zb/hasAuthor&gt; ?a .
+  ?doc &lt;http://example.org/zb/hasAuthor&gt; ?b .
+  FILTER(?a != ?b)
+
+  # Wikidata persons mapped via full zbMATH author URI
+  ?wa wdt:P1556 ?a .
+  ?wb wdt:P1556 ?b .
+
+  # advisor -&gt; student transitive closure
+  FILTER( EXISTS { ?wa (wdt:P185)+ ?wb } || EXISTS { ?wb (wdt:P185)+ ?wa } )
+}
+
+
+</Query><Paper>https://zbmath.org/?q=an%3A3625759</Paper><Paper>https://zbmath.org/?q=an%3A3618830</Paper><Paper>https://zbmath.org/?q=an%3A3577745</Paper><Paper>https://zbmath.org/?q=an%3A3590797</Paper><Paper>https://zbmath.org/?q=an%3A3595477</Paper><Paper>https://zbmath.org/?q=an%3A3558137</Paper><Paper>https://zbmath.org/?q=an%3A3560164</Paper></Solution><Solution id="28"><Query>
+PREFIX wdt: &lt;http://www.wikidata.org/prop/direct/&gt;
+SELECT DISTINCT ?doc WHERE {
+  # year match (datatype-independent)
+  ?doc &lt;http://example.org/zb/year&gt; ?y .
+  FILTER(STR(?y) = "1969")
+
+  # two different coauthors
+  ?doc &lt;http://example.org/zb/hasAuthor&gt; ?a .
+  ?doc &lt;http://example.org/zb/hasAuthor&gt; ?b .
+  FILTER(?a != ?b)
+
+  # Wikidata persons mapped via full zbMATH author URI
+  ?wa wdt:P1556 ?a .
+  ?wb wdt:P1556 ?b .
+
+  # advisor -&gt; student transitive closure
+  FILTER( EXISTS { ?wa (wdt:P185)+ ?wb } || EXISTS { ?wb (wdt:P185)+ ?wa } )
+}
+
+
+</Query><Paper>https://zbmath.org/?q=an%3A3401618</Paper></Solution><Solution id="29"><Query>
+PREFIX wdt: &lt;http://www.wikidata.org/prop/direct/&gt;
+SELECT DISTINCT ?doc WHERE {
+  # year match (datatype-independent)
+  ?doc &lt;http://example.org/zb/year&gt; ?y .
+  FILTER(STR(?y) = "1972")
+
+  # two different coauthors
+  ?doc &lt;http://example.org/zb/hasAuthor&gt; ?a .
+  ?doc &lt;http://example.org/zb/hasAuthor&gt; ?b .
+  FILTER(?a != ?b)
+
+  # Wikidata persons mapped via full zbMATH author URI
+  ?wa wdt:P1556 ?a .
+  ?wb wdt:P1556 ?b .
+
+  # advisor -&gt; student transitive closure
+  FILTER( EXISTS { ?wa (wdt:P185)+ ?wb } || EXISTS { ?wb (wdt:P185)+ ?wa } )
+}
+
+
+</Query><Paper>https://zbmath.org/?q=an%3A3389753</Paper><Paper>https://zbmath.org/?q=an%3A3393240</Paper><Paper>https://zbmath.org/?q=an%3A3398226</Paper><Paper>https://zbmath.org/?q=an%3A3469569</Paper><Paper>https://zbmath.org/?q=an%3A3406634</Paper></Solution></Solutions>
